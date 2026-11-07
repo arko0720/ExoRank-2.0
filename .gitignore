@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Local caches
+.cache/
+.ipynb_checkpoints/
+
+# Quality assurance reports
+quality_assurance/
+
+# OS
+.DS_Store
+
+# Local logs
+*.log
+
+*.pyc
+*.pyo
+*.tmp
+*.pid
+app_before_stage_*.py
+*_backup_*/

@@ -1,0 +1,20 @@
+{
+  "experiment": "Section 20.8A",
+  "created_utc": "2026-11-05T03:21:23.664183+00:00",
+  "source_cohort": "/content/SECTION_19_RECOVERED_COHORT.csv",
+  "source_cohort_sha256": "ae7d787d83613055ad1610cbbf4aed1da476fbbfc014ac91ab488b8e33ee28c7",
+  "seed": 42,
+  "folds": 5,
+  "splitter": "StratifiedGroupKFold",
+  "group": "kepid",
+  "original_metrics_reproduced": true,
+  "metric_tolerance": 1e-05,
+  "files": [
+    "/content/exorank_app/research_validation/SECTION_20_8_FULL_COHORT_OOF_20261105_032123.csv",
+    "/content/exorank_app/research_validation/SECTION_20_8_FULL_COHORT_SUMMARY_20261105_032123.csv",
+    "/content/exorank_app/research_validation/SECTION_20_8_FULL_COHORT_FOLDS_20261105_032123.csv",
+    "/content/exorank_app/research_validation/SECTION_20_8_REPRODUCIBILITY_AUDIT_20261105_032123.csv",
+    "/content/exorank_app/research_validation/SECTION_20_8_OOF_RANKING_METRICS_20261105_032123.csv"
+  ],
+  "note": "Reconstructed host-disjoint out-of-fold predictions. Do not confuse with the full-cohort deployment scores. NASA catalogue labels are the evaluation reference."
+}

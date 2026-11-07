@@ -1,0 +1,47 @@
+{
+  "project": "ExoRank",
+  "model_version": "1.0.0",
+  "training_date_utc": "2026-11-05T03:15:52.225411+00:00",
+  "source_notebook": "DSP_FINAL_PB.ipynb",
+  "deployment_notebook": "ExoRank_Dashboard_Development.ipynb",
+  "training_rows": 5206,
+  "training_hosts": 4525,
+  "confirmed": 2190,
+  "false_positive": 3016,
+  "cohort_sha256": "7c2c1c4b45a0a31ae0daf5d8abfc6ae932eb7648bf13afab9ee99b85a44b98d8",
+  "cohort_provenance": "Reconstructed from original NASA_KOI_DATASET.csv and current NASA TAP provenance metadata; counts verified, original membership hash comparison not yet performed",
+  "feature_count": 14,
+  "algorithm": "XGBoost",
+  "preprocessing": "Median imputation",
+  "model_parameters": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "random_state": 42
+  },
+  "research_oof_metrics": {
+    "roc_auc": 0.980393,
+    "average_precision": 0.971912,
+    "brier_score": 0.051145,
+    "log_loss": 0.175423
+  },
+  "evaluation_note": "Metrics are from the original host-disjoint out-of-fold research evaluation, not from this final full-cohort deployment fit.",
+  "limitations": [
+    "Trained on labelled Kepler DR25 research KOIs",
+    "Not independently validated on new candidates",
+    "Not validated for TESS objects",
+    "Scores are not habitability probabilities",
+    "NASA disposition is distinct from model output"
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "xgboost": "3.4.1"
+  }
+}

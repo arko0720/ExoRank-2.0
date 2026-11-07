@@ -1,0 +1,2 @@
+Target,Detected_Period_Days,Reference_Period_Days,Absolute_Period_Error_Days,Duration_Days,Depth_ppm,BLS_SNR_Statistic,Observations
+Kepler-10,0.8375562593765628,0.8375,5.625937656272839e-05,0.07,154.99204946915617,0.0033671642029389774,6163

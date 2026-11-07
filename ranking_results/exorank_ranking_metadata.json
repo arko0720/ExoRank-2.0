@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-05T03:20:27.364449+00:00",
+  "model_version": "1.0.0",
+  "source": "inference_reference.csv",
+  "ranking_basis": "Deployed XGBoost confirmed-class score",
+  "rows": 5206,
+  "positive_class": 1,
+  "decision_threshold": 0.5,
+  "max_reference_probability_difference": 2.9792785682936085e-08,
+  "mean_reference_probability_difference": 4.6311167181935326e-09,
+  "research_oof_metrics": {
+    "roc_auc": 0.980393,
+    "average_precision": 0.971912,
+    "brier_score": 0.051145,
+    "log_loss": 0.175423
+  },
+  "evaluation_warning": "These are full-cohort deployment rankings, not out-of-fold predictions or independent validation.",
+  "habitability_warning": "Confirmed-class score is not a habitability score."
+}
